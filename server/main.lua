@@ -42,10 +42,10 @@ RegisterNetEvent('qb-newsjob:server:addVehicleItems', function(netId, plate)
     if not exports['qb-vehiclekeys']:HasKeys(src, plate) then return end
 
     veh.itemsGranted = true
-    exports['qb-inventory']:CreateInventory('trunk-' .. plate)
+    Kora.bridge.createInventory('trunk-' .. plate)
 
     for slot, item in pairs(Config.VehicleItems) do
-        exports['qb-inventory']:AddItem('trunk-' .. plate, item.name, item.amount, slot, item.info, 'qb-newsjob:vehicleItems')
+        Kora.bridge.addItem('trunk-' .. plate, item.name, item.amount, slot, item.info, 'qb-newsjob:vehicleItems')
     end
 end)
 
@@ -53,7 +53,7 @@ local equipment = { newscam = true, newsmic = true, newsbmic = true }
 RegisterNetEvent('qb-newsjob:server:requestedEquipment', function(item)
     local Player = exports.kora_core:getPlayerData(source)
     if not Player or Player.job.name ~= 'news' or not equipment[item] then return end
-    exports['qb-inventory']:AddItem(source, item, 1, nil, nil, 'qb-newsjob:equipment-shop')
+    Kora.bridge.addItem(source, item, 1, nil, nil, 'qb-newsjob:equipment-shop')
 end)
 
 local function createNewsUseable(item, clientEvent)
