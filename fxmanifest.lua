@@ -1,14 +1,17 @@
 fx_version 'cerulean'
+name 'kora_newsjob'
 game 'gta5'
 lua54 'yes'
 author 'Kakarot'
 description 'Simple news job equipment and vehicle spawns'
-version '0.2.2'
+version '1.0.0'
 
 dependency 'kora_lib'
 dependency 'kora_core'
 -- client/main.lua calls exports.kora_target:addBoxZone at load; this forces kora_target to start first.
 dependency 'kora_target'
+dependency 'kora_inventory'
+dependency 'kora_vehiclekeys'
 
 shared_scripts {
     '@kora_lib/init.lua',

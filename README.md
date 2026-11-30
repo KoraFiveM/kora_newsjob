@@ -7,8 +7,18 @@
 > **Help shape Kora:** try it out, share feedback, report bugs through this
 > repository’s Issues, and contribute improvements through pull requests.
 
-# qb-newsjob
-News Job For QB-Core
+# kora_newsjob
+Weazel News job: garage, equipment shop and camera/microphone items.
+
+## Install
+
+1. Install with the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe), or copy this folder into your `resources` directory.
+2. Make sure its dependencies start first: `kora_lib`, `kora_core`, `kora_target`, `kora_inventory`, `kora_vehiclekeys`.
+3. Add `ensure kora_newsjob` to your `server.cfg`. A `news` job must exist in `kora_core`, and the camera and microphone items (`Config.VehicleItems`) must exist in your inventory.
+
+## Configuration
+
+Edit `config.lua`: `Config.UseableItems` (usable items, or commands when `false`), `Config.Locations` (garage, helicopter pad, shop and interior coordinates, plus the vehicle lists) and `Config.VehicleItems` (the equipment items).
 
 # License
 
