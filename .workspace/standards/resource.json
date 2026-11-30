@@ -24,14 +24,14 @@
       "fxmanifest.lua"
     ],
     "test": [
-      "test/locales.lua",
-      "test/native_apis.lua"
+      ".workspace/test/locales.lua",
+      ".workspace/test/native_apis.lua"
     ]
   },
   "exclude": [
     ".git/*",
     ".github/*",
-    ".standards/*",
+    ".workspace/standards/*",
     "node_modules/*",
     "**/node_modules/*",
     "vendor/*",

@@ -1,4 +1,4 @@
--- Run from kora_newsjob: lua5.4 test/native_apis.lua
+-- Run from kora_newsjob: lua5.4 .workspace/test/native_apis.lua
 local callbacks, events, useable = {}, {}, {}
 local job, near, spawnResult = 'news', true, 71
 local spawns, buckets, deleted = {}, {}, {}

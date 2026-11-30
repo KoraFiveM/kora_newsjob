@@ -1,4 +1,4 @@
--- From kora_newsjob: lua test/locales.lua [resource root] [kora_lib root]
+-- From kora_newsjob: lua .workspace/test/locales.lua [resource root] [kora_lib root]
 -- Uses the actual kora_lib locale loader; all resource reads are local and inert.
 local resource = (arg[1] or '.'):gsub('/$', '') .. '/'
 local library = (arg[2] or '../kora_lib'):gsub('/$', '') .. '/'
