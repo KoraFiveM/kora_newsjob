@@ -1,6 +1,6 @@
 # kora_newsjob agent guide
 
-`kora_newsjob` is the Weazel News job resource: a garage (van and helicopter) built as a `kora_lib` NUI app, an equipment counter, usable camera/microphone items, a teleporting building entrance and a job blip. Layout: `fxmanifest.lua`, `config.lua` (shared config), `client/main.lua` (blip, garage/counter/door zones), `client/spawner.lua` (garage app and vehicle spawn), `client/camera.lua` (usable equipment props, animations and camera overlay), `server/main.lua` (spawn callback, trunk and equipment grants, usable items), `locales/`, `test/` (offline Lua scripts) and `tests/` (kora_qa feature files).
+`kora_newsjob` is the Weazel News job resource: a garage (van and helicopter) built as a `kora_lib` NUI app, an equipment counter, usable camera/microphone items, a teleporting building entrance and a job blip. Layout: `fxmanifest.lua`, `config.lua` (shared config), `client/main.lua` (blip, garage/counter/door zones), `client/spawner.lua` (garage app and vehicle spawn), `client/camera.lua` (usable equipment props, animations and camera overlay), `server/main.lua` (spawn callback, trunk and equipment grants, usable items), `locales/`, `.workspace/test/` (offline Lua scripts) and `tests/` (kora_qa feature files).
 
 ## Documentation
 
@@ -12,7 +12,7 @@ Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`
 
 ## Shared contribution standards
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing. Humans and agents follow
+Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) before editing. Humans and agents follow
 the same Kora standards and self-contained local Lua checks. Preserve the domain
 constraints above and in module guides; record policy conflicts explicitly.
 

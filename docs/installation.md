@@ -87,6 +87,6 @@ No SQL import is needed. Then adjust [Configuration](./configuration.md).
 
 ## Testing
 
-- `lua test/locales.lua` (with `kora_lib` checked out alongside) checks the locale loading of the translated files.
-- `lua test/native_apis.lua` is an offline check script in `test/`.
+- `lua .workspace/test/locales.lua` (with `kora_lib` checked out alongside) checks the locale loading of the translated files.
+- `lua .workspace/test/native_apis.lua` is an offline check script in `.workspace/test/`.
 - `tests/checklist-jobs.feature` holds `kora_qa` scenarios (registered with `qa_feature` in `fxmanifest.lua`).
