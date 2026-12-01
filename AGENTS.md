@@ -1,6 +1,6 @@
 # kora_newsjob agent guide
 
-`kora_newsjob` is the Weazel News job resource: a garage (van and helicopter) built as a `kora_lib` NUI app, an equipment counter, usable camera/microphone items, a teleporting building entrance and a job blip. Layout: `fxmanifest.lua`, `config.lua` (shared config), `client/main.lua` (blip, garage/counter/door zones), `client/spawner.lua` (garage app and vehicle spawn), `client/camera.lua` (usable equipment props, animations and camera overlay), `server/main.lua` (spawn callback, trunk and equipment grants, usable items), `locales/`, `.workspace/test/` (offline Lua scripts) and `.workspace/qa/` (kora_qa feature files).
+`kora_newsjob` is the Weazel News job resource: a garage (van and helicopter) built as a `kora_lib` NUI app, an equipment counter, usable camera/microphone items, a teleporting building entrance and a job blip. Layout: `fxmanifest.lua`, `config.lua` (shared config), `client/main.lua` (blip, garage/counter/door zones), `client/spawner.lua` (garage app and vehicle spawn), `client/camera.lua` (usable equipment props, animations and camera overlay), `server/main.lua` (spawn callback, trunk and equipment grants, usable items), `locales/`, `.workspace/test/` (offline Lua scripts) and `.workspace/qa/` (kora_qa feature files). Release notes live in `.workspace/patchnotes.md` and `.workspace/CHANGELOG.md`; the version check is `server/kora_versioncheck.lua`.
 
 ## Documentation
 
