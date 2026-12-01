@@ -41,7 +41,7 @@ Edit `config.lua`: `Config.UseableItems` (usable items, or commands when `false`
 
 ## Documentation
 
-See `docs/index.md`: installation, how to use, configuration, garage, equipment, events and troubleshooting.
+See `.workspace/docs/index.md`: installation, how to use, configuration, garage, equipment, events and troubleshooting.
 
 ## Credits
 
