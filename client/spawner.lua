@@ -1,9 +1,13 @@
 function storeCurrentVehicle()
     local veh = GetVehiclePedIsIn(PlayerPedId(), false)
-    if veh == 0 then return end
+    if veh == 0 then
+        return
+    end
 
     local plate = Kora.vehicle.plate(veh)
-    if not CurrentPlate[plate] then return end
+    if not CurrentPlate[plate] then
+        return
+    end
 
     TriggerServerEvent('qb-vehiclekeys:server:RemoveVehicleKeys', plate)
     CurrentPlate[plate] = nil
@@ -11,16 +15,24 @@ function storeCurrentVehicle()
 end
 
 local function spawnReporterVehicle(args)
-    if exports.kora_core:getPlayerData({ 'job', 'name' }) ~= 'news' then return end
+    if exports.kora_core:getPlayerData({ 'job', 'name' }) ~= 'news' then
+        return
+    end
     local coords = Config.Locations[args.location].coords
 
     local netId = Kora.callback.trigger('qb-newsjob:server:spawnVehicle', args.location, args.index)
-    if not netId or netId == 0 then return end
+    if not netId or netId == 0 then
+        return
+    end
     local veh = Kora.loops.controlled(function()
         local entity = NetToVeh(netId)
-        if entity ~= 0 and DoesEntityExist(entity) then return entity end
+        if entity ~= 0 and DoesEntityExist(entity) then
+            return entity
+        end
     end, false, 5000, 25)
-    if not veh or not Kora.vehicle.requestControl(veh) then return end
+    if not veh or not Kora.vehicle.requestControl(veh) then
+        return
+    end
 
     local plate = 'WZNW' .. math.random(1000, 9999)
     SetVehicleNumberPlateText(veh, plate)
@@ -83,14 +95,20 @@ Kora.nui.registerApp({
     layout = 'compact',
     navigation = buildGarageNavigation(),
     onAction = function(actionId, context)
-        if actionId ~= spawnVehicleAction then return end
+        if actionId ~= spawnVehicleAction then
+            return
+        end
 
         local vehicle = vehicleChoices[context and context.itemId]
-        if vehicle then spawnReporterVehicle(vehicle) end
+        if vehicle then
+            spawnReporterVehicle(vehicle)
+        end
     end,
 })
 
 function menuGarage(location)
-    if not Config.Locations[location] or not Config.Locations[location].vehicles then return end
+    if not Config.Locations[location] or not Config.Locations[location].vehicles then
+        return
+    end
     Kora.nui.openApp(garageAppId, { viewId = location })
 end
